@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Primary Colors -->
+    <color name="primary">#2E7D32</color> <!-- Dark Green -->
+    <color name="primaryVariant">#1B5E20</color>
+    <color name="onPrimary">#FFFFFF</color>
+
+    <!-- Secondary -->
+    <color name="secondary">#66BB6A</color>
+    <color name="onSecondary">#000000</color>
+
+    <!-- Background -->
+    <color name="background">#F5F5F5</color>
+    <color name="onBackground">#000000</color>
+
+</resources>
